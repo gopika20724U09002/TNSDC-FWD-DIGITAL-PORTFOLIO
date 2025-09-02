@@ -1,0 +1,164 @@
+/* General Styles */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    scroll-behavior: smooth;
+
+}
+
+header {
+    background: rgb(158, 20, 147);
+    color:white;
+    padding: 10px 20px;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: white;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+}
+
+.nav-links li {
+    margin:  10px;
+
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+}
+
+.menu-toggle {
+    display: none;
+    font-size: 24px;
+    cursor: pointer;
+}
+
+/* self Section */
+.self {
+    background: #d8d2d8;
+    color: white;
+    text-align: center;
+    padding: 60px 20px;
+}
+
+.self h1 span {
+    color: rgb(158, 20, 147);
+}
+
+.btn {
+    background: rgb(158, 20, 147);
+    color: #f4f4f4;
+    padding: 10px 20px;
+    text-decoration: none;
+    border-radius: 5px;
+    display: inline-block;
+}
+
+/* About Section */
+.about {
+    background: #d8d2d8;
+    color: #832b77;
+    padding: 40px 20px;
+    text-align: center;
+}
+
+.about-content {
+    background: #d8d2d8;
+    color: rgb(175, 136, 175);
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+}
+
+
+
+/* skills Section */
+.skills {
+    padding: 40px 20px;
+    text-align: center;
+    background: #d8d2d8;
+    color: #832b77;
+}
+.skill-grid {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content:center;
+    gap: 20px;
+}
+
+.skill-card {
+    background: linear-gradient(to right, #a571ac, #832b77, #a571ac);
+    color:white;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(255, 253, 253, 0.932);
+    flex: 1 1 300px;
+}
+
+
+/* Projects Section */
+.projects {
+    text-align: center;
+    padding: 40px 20px;
+    text-align: center;
+    background: #d8d2d8;
+    color: #832b77;
+}
+
+.project-grid {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+}
+
+.project-card {
+    background: linear-gradient(to right,  #a571ac, #832b77, #a571ac);
+    color: white;
+    border-radius: 3px;
+    box-shadow: 0 2px 5px rgb(235, 232, 232);
+    flex: 1 1 300px;
+    justify-content: center;
+    padding: 20px;
+}
+
+    
+
+
+/* Contact Section */
+.contact {
+    background: #d8d2d8;
+    padding: 40px 20px;
+    text-align: center;
+    
+}
+#contact-form {
+    display: flex;
+    flex-direction: column;
+    max-width: 500px;
+    margin: 0 auto;
+    gap: 15px;
+}
+
+#contact-form input,
+#contact-form textarea {
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 20px;
+    background: rgb(158, 20, 147);
+    color: white;
+}
